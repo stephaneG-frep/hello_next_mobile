@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "hello_next_mobile",
-    "slug": "hello_next_mobile",
+    "name": "Ma Boite à Outils",
+    "slug": "ma-boite-a-outils",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -21,7 +21,8 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.maboiteaoutils"
     },
     "web": {
       "favicon": "./assets/favicon.png"
